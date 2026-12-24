@@ -1,0 +1,8 @@
+{
+  "tabs": [
+    { "file": "Welcome.md", "mode": "source" },
+    { "file": "Board.canvas", "mode": "source" }
+  ],
+  "active": 1,
+  "selection": { "canvas": "Board.canvas", "cards": ["idea"] }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "aether-mcp",
+  "version": "1.0.0",
+  "description": "Read-only MCP server that lets Claude read an Aether / Obsidian-style notes vault: Markdown notes, JSON Canvas boards, search and what is open in the app.",
+  "private": true,
+  "type": "module",
+  "bin": { "aether-mcp": "dist/server.cjs" },
+  "files": ["dist"],
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "build:prod": "node scripts/build.mjs --prod",
+    "typecheck": "tsc --noEmit",
+    "test": "npm run build && vitest run",
+    "demo": "npm run build && node scripts/demo.mjs",
+    "start": "npm run build && node dist/server.cjs"
+  },
+  "engines": { "node": ">=22.12" },
+  "keywords": ["mcp", "model-context-protocol", "claude", "obsidian", "json-canvas", "markdown"],
+  "devDependencies": {
+    "@modelcontextprotocol/sdk": "1.32.3",
+    "@types/node": "^26.6.10",
+    "esbuild": "^0.28.2",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}

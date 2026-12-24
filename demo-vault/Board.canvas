@@ -1,0 +1,11 @@
+{
+	"nodes": [
+		{ "id": "frame", "type": "group", "label": "This week", "x": -20, "y": -60, "width": 700, "height": 300 },
+		{ "id": "idea", "type": "text", "text": "Quick thought\nShip the MCP demo", "x": 0, "y": 0, "width": 260, "height": 140, "color": "4", "aether-tags": ["#launch"] },
+		{ "id": "plan", "type": "file", "file": "Projects/Launch plan.md", "x": 360, "y": 0, "width": 300, "height": 200 },
+		{ "id": "docs", "type": "link", "url": "https://modelcontextprotocol.io", "x": 0, "y": 320, "width": 260, "height": 80 }
+	],
+	"edges": [
+		{ "id": "e1", "fromNode": "idea", "fromSide": "right", "toNode": "plan", "toSide": "left", "label": "leads to" }
+	]
+}
